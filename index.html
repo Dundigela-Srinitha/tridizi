@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales & Marketing</title>
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">mbp</div>
+    <nav>
+      <ul>
+        <li><a href="#">Pre Planning</a></li>
+        <li><a href="#">Planning</a></li>
+        <li><a href="#">Post Planning</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Industries</a></li>
+      </ul>
+    </nav>
+    <div class="contact">Call Us: 9170887772</div>
+  </header>
+
+  <!-- Search -->
+  <div class="search-bar">
+    <input type="text" placeholder="Search...">
+  </div>
+
+  <!-- Slider Section -->
+  <div class="slider">
+    <div class="slides">
+      <div class="slide">Sales & Marketing</div>
+      <div class="slide">Experimental Business Plan</div>
+      <div class="slide">Investment Pitch</div>
+    </div>
+  </div>
+
+  <!-- Banner -->
+  <div class="banner">
+    <h1>Sales & Marketing</h1>
+    <img src="Asset1 (1).jpg" alt="Sales Marketing Illustration">
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <h2>About Sales & Marketing</h2>
+    <p>
+      Sales and marketing strategies are crucial for any business to grow.
+      They involve creating awareness, building customer relationships, and
+      driving revenue through effective campaigns and promotions.
+    </p>
+    
+    <h2>Key Features</h2>
+    <ul>
+      <li>Sales Planning and Execution</li>
+      <li>Marketing Campaign Management</li>
+      <li>Customer Relationship Building</li>
+      <li>Market Research and Analysis</li>
+      <li>Brand Promotion Strategies</li>
+    </ul>
+  </div>
+
+  <!-- Slider Script -->
+  <script>
+    let index = 0;
+    const slides = document.querySelector(".slides");
+    const totalSlides = document.querySelectorAll(".slide").length;
+
+    setInterval(() => {
+      index = (index + 1) % totalSlides;
+      slides.style.transform = `translateX(${-index * 100}%)`;
+    }, 3000);
+  </script>
+
+</body>
+</html>
